@@ -4,8 +4,7 @@ const PROJECTS = [
     tags: ["Python", "NumPy", "PINNs", "LaTeX"],
     // Add as many image paths as you want; they will cycle in order
     images: [
-      { src: "assets/plots/initial_code_10000.png", alt: "PINN fit at 10,000 epochs" },
-      { src: "assets/plots/initial_code_25000.png", alt: "PINN fit at 25,000 epochs" },
+
       { src: "assets/plots/initial_code_100000.png", alt: "PINN fit at 100,000 epochs" },
 
       { src: "assets/plots/loss_convergence.png", alt: "PINN fit at 100,000 epochs" },
