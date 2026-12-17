@@ -16,7 +16,8 @@ const PROJECTS = [
     result: "A zero-bias baseline failed to fit even after 100,000 epochs. After fixing the initialization, RMSE reached 0.33 at epoch 16,450, then rose to 0.72 by epoch 25,000 while the loss kept falling. The cause was the stencil in my loss, which adds energy at every step.",
     github: "https://github.com/mokasharao/PINN_NUMPY_1DSHO",
     youtube: "https://youtube.com/", // Paste your YouTube link here when ready
-    pdf: "assets/docs/PINN_NUMPY_1DSHO.pdf"
+    pdf: "assets/docs/PINN_NUMPY_1DSHO.pdf",
+    pdf2: "assets/docs/PINN_NUMPY_1DSHO_hwnotes.pdf"
   }
   // To add a new project, add a comma above and paste another { ... } block here
 ];
