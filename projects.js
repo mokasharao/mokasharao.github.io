@@ -4,12 +4,10 @@ const PROJECTS = [
     tags: ["Python", "NumPy", "PINNs", "LaTeX"],
     // Add as many image paths as you want; they will cycle in order
     images: [
-
-      { src: "assets/plots/initial_code_100000.png", alt: "PINN fit at 100,000 epochs" },
-
-      { src: "assets/plots/loss_convergence.png", alt: "PINN fit at 100,000 epochs" },
-      { src: "assets/plots/pinn_epoch_progression.png", alt: "PINN fit at 100,000 epochs" },
-      { src: "assets/plots/sweet_spot_result.png", alt: "PINN fit at 100,000 epochs" }
+      { src: "assets/plots/initial_code_100000.png", alt: "Zero-bias baseline PINN after 100,000 epochs" },
+      { src: "assets/plots/loss_convergence.png", alt: "Training loss convergence" },
+      { src: "assets/plots/pinn_epoch_progression.png", alt: "PINN fit improving over epochs" },
+      { src: "assets/plots/sweet_spot_result.png", alt: "Best PINN fit at epoch 16,450" }
     ],
     problem: "Solve the 1D simple harmonic oscillator on [0, 10] with u(0) = 7, u'(0) = 0 and compare with the exact solution 7 cos(πt).",
     method: "Neural network trained with a finite-difference residual on 1,001 points. Gradients derived by hand (no autograd) and checked against finite differences; Adam written in NumPy.",
@@ -18,8 +16,23 @@ const PROJECTS = [
     youtube: "https://youtube.com/", // Paste your YouTube link here when ready
     pdf: "assets/docs/PINN_NUMPY_1DSHO.pdf",
     pdf2: "assets/docs/PINN_NUMPY_1DSHO_hwnotes.pdf"
+  },
+  {
+    title: "Alpha Decay as Quantum Tunnelling (Schrödinger vs Klein–Gordon)",
+    tags: ["Python", "NumPy", "SciPy", "WKB", "LaTeX"],
+    images: [
+      { src: "assets/plots/density_circle.png", alt: "U-238 probability density falling across the Coulomb barrier" },
+      { src: "assets/plots/barrier.png", alt: "Coulomb barrier for Po-212 and U-238" }
+    ],
+    problem: "Model alpha decay of six even-even nuclei (Po-212 to Th-232) as tunnelling through a Coulomb barrier, and compare the Schrödinger and relativistic Klein–Gordon results.",
+    method: "Gamow (WKB) tunnelling probability with an attempt frequency and one global correction factor P_α fitted to experimental half-lives. WKB checked against an exact solution of the radial wave equation (Runge–Kutta shooting).",
+    result: "P_α depends strongly on the radius parameter r0 (0.13 at r0 = 1.2 fm); half-lives reproduced within a factor of a few over 24 orders of magnitude. Klein–Gordon shortens half-lives by only 1.7–4.8%. WKB is off by about a factor of two, mainly from the sudden jump in the potential at the nuclear edge.",
+    github: "https://github.com/mokasharao/alpha_decay",
+    youtube: "https://youtube.com/", // Paste your YouTube link here when ready
+    pdf: "assets/docs/alpha_decay_report.pdf",
+    pdf2: "assets/docs/alpha_decay_hwnotes.pdf"
   }
-  // To add a new project, add a comma above and paste another { ... } block here
+  // To add a new project, add a comma after the } above and paste another { ... } block here
 ];
 
 function renderProjects() {
