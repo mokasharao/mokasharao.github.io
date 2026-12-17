@@ -66,6 +66,7 @@ function renderProjects() {
             ${p.github ? `<a href="${p.github}" target="_blank" rel="noopener" class="btn btn-small btn-primary">GitHub Repo</a>` : ""}
             ${p.youtube ? `<a href="${p.youtube}" target="_blank" rel="noopener" class="btn btn-small btn-youtube">YouTube Demo</a>` : ""}
             ${p.pdf ? `<a href="${p.pdf}" target="_blank" rel="noopener" class="btn btn-small btn-secondary">Read Report (PDF)</a>` : ""}
+            ${p.pdf2 ? `<a href="${p.pdf2}" target="_blank" rel="noopener" class="btn btn-small btn-secondary">Handwritten Notes (PDF)</a>` : ""}
           </div>
         </div>
       </article>
